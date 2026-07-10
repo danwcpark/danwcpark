@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi there 👋 I'm Dan based in Tokyo, Japan
 
 <!--
 **danwcpark/danwcpark** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
